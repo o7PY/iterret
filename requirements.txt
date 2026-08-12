@@ -1,0 +1,33 @@
+# ITERRET dependencies. Verified against Python 3.11.15 in a dedicated conda env
+# (`conda create -n iterret python=3.11 && pip install -r requirements.txt`).
+#
+# The entire package was audited import-by-import: these two are the ONLY
+# third-party packages it touches (everything else used is Python stdlib --
+# json, re, math, os, sys, time, argparse, dataclasses, functools, typing, abc).
+
+# Required -- the online LangGraph controller (iterret/graph.py) cannot be
+# constructed without this.
+langgraph==1.2.5
+
+# Required only for real-LLM mode (iterret/llm_client.py's
+# OpenAICompatibleLLMClient, used via --use-real-llm against any
+# OpenAI-compatible server, e.g. `vllm serve Qwen/Qwen3-4B-Instruct-2507 ...`).
+# Importing iterret without `openai` installed still works (MockLLMClient has
+# no dependency on it) -- this only raises if you construct
+# OpenAICompatibleLLMClient and call .chat() without it installed.
+openai==2.43.0
+
+# Optional. iterret/experience_bank.py's SentenceTransformerEmbeddingBackend
+# uses this for real embedding-based similarity in the experience bank; if
+# it's not installed (as in the env this was actually run/verified in),
+# build_default_embedding_backend() transparently falls back to a
+# dependency-free token-overlap backend (KeywordOverlapEmbeddingBackend) --
+# no code changes needed either way. Uncomment to enable real embeddings:
+# sentence-transformers>=3.0
+
+# Optional, same graceful-fallback pattern as above. iterret/metrics.py's
+# LoCoMo scoring protocol (ported from declare-lab/delta-Mem) uses
+# nltk.stem.PorterStemmer if available; without it, scoring still runs, just
+# without stemming (e.g. "adopted" won't match "adopt"). No corpus download
+# needed -- PorterStemmer is a pure algorithm, not a data-backed model.
+nltk==3.9.4

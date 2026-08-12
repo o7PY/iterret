@@ -1,0 +1,21 @@
+# Deny-by-default: only the ITERRET package, its entrypoints and the README
+# (plus this file and requirements.txt) are tracked from this folder.
+*
+
+!.gitignore
+!requirements.txt
+!README.md
+!run_locomo_eval.py
+!run_inference.py
+
+!iterret/
+!iterret/**
+
+# ...but not bytecode caches inside iterret/
+iterret/**/__pycache__/
+iterret/**/__pycache__/**
+*.pyc
+
+# The two COLM 2026 workshop paper PDFs (MOSS + CBW) are used locally as
+# source material for README.md but are not published from this repo.
+*.pdf
