@@ -2,6 +2,12 @@
 
 **Accepted at COLM 2026 — MOSS (Small-Scale Frontier Track) and CBW workshops.**
 
+**Papers:**
+[Iterative Memory Reconstruction for Long-Horizon Conversational Agents](https://openreview.net/forum?id=Vn2KAyYNCr) (CBW) ·
+[ITERRET: Iterative Memory Reconstruction for Long-Horizon Conversational Agents (Small-Scale Frontier Track)](https://openreview.net/forum?id=ULmwMHXgBv) (MOSS)
+
+This repo implements exactly the system described in these two papers — no unrelated code.
+
 ITERRET (published under the name **IMR — Iterative Memory Reconstruction** at the
 CBW workshop) is a training-free, closed-loop memory system for long-horizon
 conversational QA. It answers questions over dialogues that are far too long
