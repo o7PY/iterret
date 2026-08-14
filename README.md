@@ -3,8 +3,8 @@
 **Accepted at COLM 2026 — MOSS (Small-Scale Frontier Track) and CBW workshops.**
 
 **Papers:**
-[Iterative Memory Reconstruction for Long-Horizon Conversational Agents](https://openreview.net/forum?id=Vn2KAyYNCr) (CBW) ·
-[ITERRET: Iterative Memory Reconstruction for Long-Horizon Conversational Agents (Small-Scale Frontier Track)](https://openreview.net/forum?id=ULmwMHXgBv) (MOSS)
+[![OpenReview](https://img.shields.io/badge/OpenReview-CBW%20Workshop-red)](https://openreview.net/forum?id=Vn2KAyYNCr)
+[![OpenReview](https://img.shields.io/badge/OpenReview-MOSS%20Workshop-red)](https://openreview.net/forum?id=ULmwMHXgBv)
 
 This repo implements exactly the system described in these two papers — no unrelated code.
 
