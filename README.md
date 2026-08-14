@@ -192,9 +192,11 @@ questions benefit from the same distilled guidance.
 Nitin Vetcha, Pragnya Yadav, Hrishikesh Vinay, Banaj Mahajan, Ahan Phatak, and Tejas K.
 Iterative Memory Reconstruction for Long-Horizon Conversational Agents.
 Workshop paper, COLM 2026 (CBW).
+https://openreview.net/forum?id=Vn2KAyYNCr
 
 Nitin Vetcha, Pragnya Yadav, Hrishikesh Vinay, Banaj Mahajan, Ahan Phatak, and Tejas K.
 ITERRET: Iterative Memory Reconstruction for Long-Horizon Conversational Agents
 (Small-Scale Frontier Track).
 To appear at COLM 2026 (MOSS workshop).
+https://openreview.net/forum?id=ULmwMHXgBv
 ```
